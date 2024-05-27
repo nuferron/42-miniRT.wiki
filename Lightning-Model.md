@@ -28,10 +28,10 @@ Where _N_ is a normal vector of the object for that point and _L_ is the (normal
 
 The final color for that point will be:
 $$C = A + D + S$$
-<img width="454" alt="Ambient light" src="https://github.com/nuferron/42-miniRT/assets/138325463/1555ae9f-584a-4758-99a7-08f9d87bcdec">
+<img width="450" alt="Ambient light" src="https://github.com/nuferron/42-miniRT/assets/138325463/1555ae9f-584a-4758-99a7-08f9d87bcdec">
 
-<img width="424" alt="Diffuse light" src="https://github.com/nuferron/42-miniRT/assets/138325463/bf22fb93-c644-4fad-9497-9ad0a3071dd9">
+<img width="450" alt="Diffuse light" src="https://github.com/nuferron/42-miniRT/assets/138325463/bf22fb93-c644-4fad-9497-9ad0a3071dd9">
 
-<img width="386" alt="Specular ligth" src="https://github.com/nuferron/42-miniRT/assets/138325463/9e63062a-bf01-4407-9ccc-039668783540">
+<img width="450" alt="Specular ligth" src="https://github.com/nuferron/42-miniRT/assets/138325463/9e63062a-bf01-4407-9ccc-039668783540">
 
-<img width="400" alt="All" src="https://github.com/nuferron/42-miniRT/assets/138325463/d34a4040-d4e4-41fa-aa4a-463f92ad5f9d">
+<img width="450" alt="All" src="https://github.com/nuferron/42-miniRT/assets/138325463/d34a4040-d4e4-41fa-aa4a-463f92ad5f9d">
