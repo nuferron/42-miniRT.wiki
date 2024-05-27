@@ -6,5 +6,5 @@ Unlike rasterization, which approximates these effects for real-time performance
 
 <p align="center">
 <img width="300" alt="spheres_light.rt" src="https://github.com/nuferron/42-miniRT/assets/138325463/3b209b00-db19-4546-bb00-e381f7d0f624">
-<img width="330" alt="this_beautiful_place.rt" src="https://github.com/nuferron/42-miniRT/assets/138325463/a1bed25e-9af7-4733-8bd1-b1ea7aeb695b">
+<img width="430" alt="this_beautiful_place.rt" src="https://github.com/nuferron/42-miniRT/assets/138325463/a1bed25e-9af7-4733-8bd1-b1ea7aeb695b">
 </p>
