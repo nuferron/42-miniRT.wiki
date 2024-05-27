@@ -35,5 +35,9 @@ As for the figures, our ray-tracer can process spheres, cylinders, planes and co
   + Color in RGB format `[0-255]`
 
 There can be as many figures as you want in the scene, however, the more figures, the slower the program will be.
+
 >[!NOTE]
->Although we expect the normalized orientation vector to be, well, <ins>normalized</ins>, if the user a random vector, we will normalize it and a warning will be displayed in the terminal.
+>Although we expect the normalized orientation vector to be, well, normalized, if the user an _unnormalized_ vector, <ins>we will normalize it</ins> and a warning will be displayed on the terminal.
+
+>[!TIP]
+>Checkout our [tests](https://github.com/nuferron/42-miniRT/tree/main/tests) to see some examples of valid and invalid scene files!
