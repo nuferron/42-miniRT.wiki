@@ -1,10 +1,10 @@
 In the scene file, the user has to include information about the ambient lightning, the light and the camera. Each sub-element must be separated by at least one space or tabulation:
 * Ambient Light (A):
-  + Intensity or ratio `[0.0 - 1.0]`
+  + Intensity or ratio `[0.0-1.0]`
   + Color in RGB format `[0-255]`
 * Light (L):
   + Position `[x,y,z]`
-  + Intensity `[0.0 - 1.0]`
+  + Intensity `[0.0-1.0]`
   + Color in RGB format `[0-255]`
 * Camera (C):
   + Position `[x,y,z]`
